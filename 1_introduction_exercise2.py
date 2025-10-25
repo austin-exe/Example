@@ -4,7 +4,7 @@ while True:
         age = int(input("What is your age? "))
         break   
     except ValueError:
-        print("Nigga just type your age in numbers yo, ")
+        print(" Just type your age in numbers yo, ")
 
 current_year = 2025
 birth_year = current_year - age
